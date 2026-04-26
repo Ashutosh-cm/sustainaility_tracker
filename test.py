@@ -6,7 +6,7 @@ import google.generativeai as genai
 import plotly.express as px
 
 # --- API CONFIGURATION ---
-GEMINI_API_KEY = "AIzaSyCnOhxGF7i6C15JPwrjfjQ1cET6x10Z8Hc"
+# //GEMINI_API_KEY = "AIzaSyCnOhxGF7i6C15JPwrjfjQ1cET6x10Z8Hc"
 genai.configure(api_key=GEMINI_API_KEY)
 
 # --- PAGE CONFIGURATION ---
